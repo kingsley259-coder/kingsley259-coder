@@ -6,9 +6,9 @@ I’m pursuing a **B.S. in Computer Science at Morgan State University (May 2027
 
 ## Selected projects
 
-### Savor & Plan — PHP, MySQL
+### [Savor & Plan](https://github.com/kingsley259-coder/savor-and-plan) — PHP, MySQL
 
-Co-developed a meal planner backed by **11 tables and 14 foreign keys**. The app prevents duplicate meal slots and combines ingredients from planned meals into grocery lists. Academic team project; source is not published here.
+Co-developed a meal planner backed by **11 tables and 14 foreign keys**. The app prevents duplicate meal slots and combines ingredients from planned meals into grocery lists. Course team project; the source archive and SQL are in the repository.
 
 ### Club Management Platform — React, Node.js, MySQL
 
